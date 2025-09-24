@@ -1,0 +1,39 @@
+name: flutter_shop
+description: "A new Flutter project that uses Provider for state management."
+publish_to: 'none' 
+version: 1.0.0+1
+
+environment:
+  # Menggunakan rentang yang lebih fleksibel
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+    
+  # Menggunakan versi stabil terbaru dari pub.dev
+  shared_preferences: ^2.2.3
+  cupertino_icons: ^1.0.8
+  go_router: ^14.1.2 # Versi stabil saat ini
+  provider: ^6.1.2 # Versi stabil saat ini
+
+  window_size:
+    git:
+      url: https://github.com/google/flutter-desktop-embedding.git
+      path: plugins/window_size
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+    
+  flutter_lints: ^4.0.0 # Versi stabil saat ini
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: Corben
+      fonts:
+        - asset: fonts/Corben/Corben-Bold.ttf
+          # PERBAIKAN: weight untuk Bold adalah 700
+          weight: 700
